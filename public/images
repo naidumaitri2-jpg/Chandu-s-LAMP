@@ -1,0 +1,51 @@
+:root{
+  --navy:#183b73;--blue:#2878d0;--sky:#eaf5ff;--yellow:#ffc83d;
+  --orange:#ff914d;--green:#32a879;--ink:#20304a;--muted:#66758c;
+  --white:#fff;--line:#e4ebf4;--shadow:0 12px 30px rgba(28,61,105,.10);
+}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,"Noto Sans Telugu",sans-serif;background:#f4f8fd;color:var(--ink)}
+button,input{font:inherit}
+button{cursor:pointer;border:0}
+header{background:linear-gradient(120deg,#183b73,#2878d0);color:white;padding:18px 5%;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}
+.lamp{width:48px;height:48px;border-radius:16px;background:var(--yellow);display:grid;place-items:center;font-size:27px;box-shadow:0 5px 0 #d99516}
+.brand h1{margin:0;font-size:25px;letter-spacing:2px}.brand small{display:block;color:#dcecff;margin-top:3px}
+.header-pill{background:#ffffff20;border:1px solid #ffffff50;border-radius:30px;padding:9px 14px;font-size:13px}
+main{max-width:1120px;margin:26px auto;padding:0 18px 50px}
+.hero{background:linear-gradient(120deg,#fff3cb,#fff);border:1px solid #ffe3a0;border-radius:24px;padding:25px;display:flex;align-items:center;justify-content:space-between;gap:18px;box-shadow:var(--shadow)}
+.hero h2{font-size:clamp(24px,4vw,36px);color:var(--navy);margin:0 0 8px}
+.hero p{margin:0;color:#58657a;line-height:1.6}
+.hero-art{font-size:70px;min-width:100px;text-align:center}
+.section-title{display:flex;justify-content:space-between;align-items:center;margin:28px 2px 14px}
+.section-title h2{margin:0;color:var(--navy);font-size:21px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:15px}
+.card{background:white;border:1px solid var(--line);border-radius:20px;padding:19px;box-shadow:var(--shadow)}
+.module{min-height:145px;text-align:left;transition:.18s}
+.module:hover{transform:translateY(-3px);border-color:#a9c9ed}
+.module .emoji{font-size:34px}.module h3{margin:10px 0 5px;color:var(--navy)}
+.module p{margin:0;color:var(--muted);font-size:13px;line-height:1.5}
+.primary{background:var(--blue);color:white;border-radius:12px;padding:11px 16px;font-weight:700}
+.secondary{background:#eaf3ff;color:var(--navy);border-radius:12px;padding:10px 14px;font-weight:700}
+.back{background:#edf3fa;color:var(--navy);padding:9px 13px;border-radius:10px;font-weight:700}
+.panel{margin-top:20px}
+.panel h2{color:var(--navy);margin-top:0}
+.big-letter{font-size:76px;font-weight:800;color:var(--blue);text-align:center;margin:8px}
+.word{font-size:24px;text-align:center;font-weight:700;color:var(--navy)}
+.center{text-align:center}
+.controls{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.pill{display:inline-block;background:#eef5ff;color:var(--navy);border-radius:30px;padding:7px 12px;font-size:13px}
+.answer-row{display:flex;gap:9px;justify-content:center;flex-wrap:wrap;margin:15px 0}
+.answer-row input{width:min(280px,100%);border:1px solid #cbd8e8;border-radius:12px;padding:12px}
+.feedback{min-height:28px;font-weight:700;text-align:center;margin:12px 0}
+.good{color:#16875b}.bad{color:#c34c42}
+.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;max-width:480px;margin:18px auto}
+.choice{padding:14px;background:#f0f6ff;border:2px solid #dce9f8;border-radius:13px;color:var(--navy);font-weight:700}
+.choice:hover{border-color:var(--blue)}
+.shape-number{font-size:80px;color:#ff9b37;font-weight:900;text-shadow:3px 4px #ffe2a8}
+.progress-track{height:10px;background:#e8eef6;border-radius:20px;overflow:hidden}
+.progress-fill{height:100%;background:linear-gradient(90deg,#36b887,#8edb7c);width:0;transition:.3s}
+footer{text-align:center;color:#718096;padding:22px;font-size:13px}
+.hidden{display:none!important}
+.notice{background:#fff8df;border:1px solid #f6dfa0;border-radius:13px;padding:12px;color:#72551a;font-size:13px;line-height:1.5}
+@media(max-width:600px){header{padding:14px 18px}.hero{padding:19px}.hero-art{font-size:52px}.brand h1{font-size:21px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.module{padding:14px}.module h3{font-size:16px}}
